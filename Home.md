@@ -1,1 +1,1 @@
-Welcome to the elmo wiki!
+Welcome to the NEMO wiki!
